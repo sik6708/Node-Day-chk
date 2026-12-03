@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>자료 전송 점검</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">업무 점검</p>
+          <h1>자료 전송 점검</h1>
+          <p id="reportDate" class="muted">기준일 설정을 확인하는 중...</p>
+        </div>
+        <button id="runChecks" class="primary" type="button">기준일 건수 조회</button>
+      </header>
+
+      <p id="message" class="message" aria-live="polite">조회 전</p>
+
+      <section class="panel" aria-labelledby="liveTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">전송 비교</p>
+            <h2 id="liveTitle">실시간 전송건수</h2>
+          </div>
+          <span id="liveStatus" class="badge pending">조회 전</span>
+        </div>
+        <div id="liveResults" class="live-grid"></div>
+      </section>
+
+      <section class="panel" aria-labelledby="checksTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">상태 확인</p>
+            <h2 id="checksTitle">점검 항목</h2>
+          </div>
+        </div>
+        <div id="checkResults" class="check-list"></div>
+      </section>
+
+      <section id="detailsPanel" class="panel details-panel" hidden aria-labelledby="detailsTitle">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">상세 자료</p>
+            <h2 id="detailsTitle">상세 조회</h2>
+            <p id="detailsPage" class="muted"></p>
+          </div>
+          <button id="closeDetails" class="secondary" type="button">상세 닫기</button>
+        </div>
+        <p id="detailsMessage" class="message" aria-live="polite"></p>
+        <div class="table-wrap">
+          <table id="detailsTable"></table>
+        </div>
+        <nav class="pagination" aria-label="상세 자료 페이지">
+          <button id="previousPage" class="secondary" type="button">이전</button>
+          <button id="nextPage" class="secondary" type="button">다음</button>
+        </nav>
+      </section>
+
+      <footer class="footer">조회는 버튼을 눌렀을 때만 실행됩니다.</footer>
+    </main>
+  </body>
+</html>

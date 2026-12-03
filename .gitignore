@@ -1,0 +1,5 @@
+.env
+node_modules/
+npm-debug.log*
+# Excludes local server and startup diagnostics from the repository.
+*.log

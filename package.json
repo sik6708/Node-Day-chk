@@ -1,0 +1,17 @@
+{
+  "name": "internal-transfer-check-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Windows-hosted SQL Server transfer status dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "dependencies": {
+    "mssql": "12.8.4",
+    "msnodesqlv8": "6.3.0"
+  }
+}
