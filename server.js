@@ -12,6 +12,8 @@ const staticFiles = new Map([
   ["/", ["index.html", "text/html; charset=utf-8"]],
   ["/app.js", ["app.js", "text/javascript; charset=utf-8"]],
   ["/styles.css", ["styles.css", "text/css; charset=utf-8"]],
+  ["/design-preview", ["design-preview.html", "text/html; charset=utf-8"]],
+  ["/design-preview.css", ["design-preview.css", "text/css; charset=utf-8"]],
 ]);
 // Sets the maximum number of detail rows per page.
 const detailPageSize = 10;
